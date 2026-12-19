@@ -1,4 +1,4 @@
-# trtt-bootstrap-responsive-web-framework
+# TRTT Bootstrap Responsive Web Framework
 
 **TRTT Voyage repository workspace**
 
